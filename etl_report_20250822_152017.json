@@ -1,0 +1,16 @@
+{
+  "execution_time": {
+    "start": "2025-08-22T15:20:10.016173",
+    "end": "2025-08-22T15:20:17.239969",
+    "duration_seconds": 7.223796
+  },
+  "data_statistics": {
+    "extracted_rows": 50,
+    "transformed_rows": 50,
+    "loaded_rows": 50,
+    "data_source": "api",
+    "database_connector": "pymysql"
+  },
+  "success": true,
+  "errors": []
+}

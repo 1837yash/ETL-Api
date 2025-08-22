@@ -1,0 +1,152 @@
+2025-08-21 17:58:12,221 - __main__ - INFO - ==================================================
+2025-08-21 17:58:12,231 - __main__ - INFO - ETL Pipeline Started
+2025-08-21 17:58:12,233 - __main__ - INFO - ==================================================
+2025-08-21 17:58:12,234 - __main__ - INFO - EXTRACT phase started
+2025-08-21 17:58:12,235 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-21 17:58:16,396 - __main__ - WARNING - API request failed (attempt 1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000023770281BE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 17:58:21,398 - __main__ - INFO - Attempting to extract data from API (attempt 2/3)
+2025-08-21 17:58:25,466 - __main__ - WARNING - API request failed (attempt 2): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000237702A1090>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 17:58:30,469 - __main__ - INFO - Attempting to extract data from API (attempt 3/3)
+2025-08-21 17:58:34,539 - __main__ - WARNING - API request failed (attempt 3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000237702A1950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 17:58:34,540 - __main__ - ERROR - ==================================================
+2025-08-21 17:58:34,540 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-21 17:58:34,541 - __main__ - ERROR - Error: Failed to fetch data from API after 3 attempts: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000237702A1950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 17:58:34,542 - __main__ - ERROR - ==================================================
+2025-08-21 17:58:34,545 - __main__ - INFO - Report saved to etl_report_20250821_175834.json
+2025-08-21 17:58:34,545 - __main__ - ERROR - ETL Pipeline failed
+2025-08-21 18:14:46,977 - __main__ - INFO - ==================================================
+2025-08-21 18:14:46,978 - __main__ - INFO - ETL Pipeline Started
+2025-08-21 18:14:46,978 - __main__ - INFO - ==================================================
+2025-08-21 18:14:46,979 - __main__ - INFO - EXTRACT phase started
+2025-08-21 18:14:46,979 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-21 18:14:51,050 - __main__ - WARNING - API request failed (attempt 1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000201D4BB1BE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 18:14:56,053 - __main__ - INFO - Attempting to extract data from API (attempt 2/3)
+2025-08-21 18:15:00,106 - __main__ - WARNING - API request failed (attempt 2): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000201D4BD1090>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 18:15:05,107 - __main__ - INFO - Attempting to extract data from API (attempt 3/3)
+2025-08-21 18:15:09,175 - __main__ - WARNING - API request failed (attempt 3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000201D4BD1950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 18:15:09,177 - __main__ - ERROR - ==================================================
+2025-08-21 18:15:09,178 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-21 18:15:09,179 - __main__ - ERROR - Error: Failed to fetch data from API after 3 attempts: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000201D4BD1950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-21 18:15:09,181 - __main__ - ERROR - ==================================================
+2025-08-21 18:15:09,199 - __main__ - INFO - Report saved to etl_report_20250821_181509.json
+2025-08-21 18:15:09,203 - __main__ - ERROR - ETL Pipeline failed
+2025-08-22 13:33:37,527 - __main__ - INFO - ==================================================
+2025-08-22 13:33:37,527 - __main__ - INFO - ETL Pipeline Started
+2025-08-22 13:33:37,528 - __main__ - INFO - ==================================================
+2025-08-22 13:33:37,528 - __main__ - INFO - EXTRACT phase started
+2025-08-22 13:33:37,528 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-22 13:33:41,637 - __main__ - WARNING - API request failed (attempt 1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AA51C45BE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:33:46,640 - __main__ - INFO - Attempting to extract data from API (attempt 2/3)
+2025-08-22 13:33:50,728 - __main__ - WARNING - API request failed (attempt 2): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AA51C61090>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:33:55,731 - __main__ - INFO - Attempting to extract data from API (attempt 3/3)
+2025-08-22 13:33:59,798 - __main__ - WARNING - API request failed (attempt 3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AA51C61950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:33:59,799 - __main__ - ERROR - ==================================================
+2025-08-22 13:33:59,799 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-22 13:33:59,800 - __main__ - ERROR - Error: Failed to fetch data from API after 3 attempts: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001AA51C61950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:33:59,801 - __main__ - ERROR - ==================================================
+2025-08-22 13:33:59,804 - __main__ - INFO - Report saved to etl_report_20250822_133359.json
+2025-08-22 13:33:59,805 - __main__ - ERROR - ETL Pipeline failed
+2025-08-22 13:34:05,751 - __main__ - INFO - ==================================================
+2025-08-22 13:34:05,753 - __main__ - INFO - ETL Pipeline Started
+2025-08-22 13:34:05,754 - __main__ - INFO - ==================================================
+2025-08-22 13:34:05,756 - __main__ - INFO - EXTRACT phase started
+2025-08-22 13:34:05,757 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-22 13:34:10,013 - __main__ - WARNING - API request failed (attempt 1): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56621BE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:34:15,015 - __main__ - INFO - Attempting to extract data from API (attempt 2/3)
+2025-08-22 13:34:19,079 - __main__ - WARNING - API request failed (attempt 2): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56641090>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:34:24,082 - __main__ - INFO - Attempting to extract data from API (attempt 3/3)
+2025-08-22 13:34:28,192 - __main__ - WARNING - API request failed (attempt 3): HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56641950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:34:28,193 - __main__ - ERROR - ==================================================
+2025-08-22 13:34:28,194 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-22 13:34:28,195 - __main__ - ERROR - Error: Failed to fetch data from API after 3 attempts: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56641950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-08-22 13:34:28,198 - __main__ - ERROR - ==================================================
+2025-08-22 13:34:28,399 - __main__ - INFO - Report saved to etl_report_20250822_133428.json
+2025-08-22 13:34:28,402 - __main__ - ERROR - ETL Pipeline failed
+2025-08-22 14:53:50,060 - __main__ - INFO - ==================================================
+2025-08-22 14:53:50,087 - __main__ - INFO - ETL Pipeline Started
+2025-08-22 14:53:50,088 - __main__ - INFO - ==================================================
+2025-08-22 14:53:50,088 - __main__ - INFO - EXTRACT phase started
+2025-08-22 14:53:50,089 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-22 14:53:52,258 - __main__ - INFO - Successfully extracted 50 rows from API
+2025-08-22 14:53:52,261 - __main__ - INFO - Data validation passed at extract stage
+2025-08-22 14:53:52,262 - __main__ - INFO - TRANSFORM phase started
+2025-08-22 14:53:52,263 - __main__ - INFO - Starting data transformation with 50 rows
+2025-08-22 14:53:52,265 - __main__ - INFO - Handling missing values...
+2025-08-22 14:53:52,340 - __main__ - INFO - Handled 0 missing values
+2025-08-22 14:53:52,537 - __main__ - INFO - Removed 0 duplicate rows
+2025-08-22 14:53:52,697 - __main__ - INFO - Data validation passed at transform stage
+2025-08-22 14:53:52,698 - __main__ - INFO - Transformation completed: 50 -> 50 rows
+2025-08-22 14:53:52,700 - __main__ - INFO - Data shape after transformation: (50, 5)
+2025-08-22 14:53:52,701 - __main__ - INFO - LOAD phase started
+2025-08-22 14:53:52,702 - __main__ - INFO - Starting data load to MySQL table 'people_data'
+2025-08-22 14:53:53,200 - __main__ - INFO - SQLAlchemy engine created successfully
+2025-08-22 14:53:53,298 - __main__ - ERROR - Database connection error: Authentication plugin 'caching_sha2_password' is not supported
+2025-08-22 14:53:53,299 - __main__ - ERROR - Backup creation failed: Authentication plugin 'caching_sha2_password' is not supported
+2025-08-22 14:53:53,324 - __main__ - ERROR - SQLAlchemy error during data load: (mysql.connector.errors.NotSupportedError) Authentication plugin 'caching_sha2_password' is not supported
+(Background on this error at: https://sqlalche.me/e/20/tw8g)
+2025-08-22 14:53:53,325 - __main__ - ERROR - ==================================================
+2025-08-22 14:53:53,326 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-22 14:53:53,327 - __main__ - ERROR - Error: Data loading failed
+2025-08-22 14:53:53,327 - __main__ - ERROR - ==================================================
+2025-08-22 14:53:53,335 - __main__ - INFO - Report saved to etl_report_20250822_145353.json
+2025-08-22 14:53:53,339 - __main__ - ERROR - ETL Pipeline failed
+2025-08-22 15:06:59,003 - __main__ - INFO - ==================================================
+2025-08-22 15:06:59,004 - __main__ - INFO - ETL Pipeline Started
+2025-08-22 15:06:59,005 - __main__ - INFO - ==================================================
+2025-08-22 15:06:59,005 - __main__ - INFO - EXTRACT phase started
+2025-08-22 15:06:59,006 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-22 15:07:01,094 - __main__ - INFO - Successfully extracted 50 rows from API
+2025-08-22 15:07:01,098 - __main__ - INFO - Data validation passed at extract stage
+2025-08-22 15:07:01,099 - __main__ - INFO - TRANSFORM phase started
+2025-08-22 15:07:01,100 - __main__ - INFO - Starting data transformation with 50 rows
+2025-08-22 15:07:01,101 - __main__ - INFO - Handling missing values...
+2025-08-22 15:07:01,113 - __main__ - INFO - Handled 0 missing values
+2025-08-22 15:07:01,119 - __main__ - INFO - Removed 0 duplicate rows
+2025-08-22 15:07:01,133 - __main__ - INFO - Data validation passed at transform stage
+2025-08-22 15:07:01,135 - __main__ - INFO - Transformation completed: 50 -> 50 rows
+2025-08-22 15:07:01,137 - __main__ - INFO - Data shape after transformation: (50, 5)
+2025-08-22 15:07:01,138 - __main__ - INFO - LOAD phase started
+2025-08-22 15:07:01,140 - __main__ - INFO - Starting data load to MySQL table 'people_data'
+2025-08-22 15:07:01,230 - __main__ - INFO - SQLAlchemy engine created successfully
+2025-08-22 15:07:01,237 - __main__ - ERROR - Database connection error: Authentication plugin 'caching_sha2_password' is not supported
+2025-08-22 15:07:01,238 - __main__ - ERROR - Backup creation failed: Authentication plugin 'caching_sha2_password' is not supported
+2025-08-22 15:07:01,245 - __main__ - ERROR - SQLAlchemy error during data load: (mysql.connector.errors.NotSupportedError) Authentication plugin 'caching_sha2_password' is not supported
+(Background on this error at: https://sqlalche.me/e/20/tw8g)
+2025-08-22 15:07:01,246 - __main__ - ERROR - ==================================================
+2025-08-22 15:07:01,247 - __main__ - ERROR - ETL Pipeline Failed
+2025-08-22 15:07:01,247 - __main__ - ERROR - Error: Data loading failed
+2025-08-22 15:07:01,248 - __main__ - ERROR - ==================================================
+2025-08-22 15:07:01,252 - __main__ - INFO - Report saved to etl_report_20250822_150701.json
+2025-08-22 15:07:01,253 - __main__ - ERROR - ETL Pipeline failed
+2025-08-22 15:20:10,014 - __main__ - INFO - Using PyMySQL connector (recommended for authentication issues)
+2025-08-22 15:20:10,016 - __main__ - INFO - ==================================================
+2025-08-22 15:20:10,017 - __main__ - INFO - ETL Pipeline Started
+2025-08-22 15:20:10,018 - __main__ - INFO - Database Connector: pymysql
+2025-08-22 15:20:10,019 - __main__ - INFO - ==================================================
+2025-08-22 15:20:10,019 - __main__ - INFO - EXTRACT phase started
+2025-08-22 15:20:10,020 - __main__ - INFO - Attempting to extract data from API (attempt 1/3)
+2025-08-22 15:20:12,094 - __main__ - INFO - Successfully extracted 50 rows from API
+2025-08-22 15:20:12,095 - __main__ - INFO - Data validation passed at extract stage
+2025-08-22 15:20:12,096 - __main__ - INFO - TRANSFORM phase started
+2025-08-22 15:20:12,097 - __main__ - INFO - Starting data transformation with 50 rows
+2025-08-22 15:20:12,098 - __main__ - INFO - Handling missing values...
+2025-08-22 15:20:12,106 - __main__ - INFO - Handled 0 missing values
+2025-08-22 15:20:12,111 - __main__ - INFO - Removed 0 duplicate rows
+2025-08-22 15:20:12,121 - __main__ - INFO - Data validation passed at transform stage
+2025-08-22 15:20:12,123 - __main__ - INFO - Transformation completed: 50 -> 50 rows
+2025-08-22 15:20:12,124 - __main__ - INFO - Data shape after transformation: (50, 5)
+2025-08-22 15:20:12,125 - __main__ - INFO - LOAD phase started
+2025-08-22 15:20:12,125 - __main__ - INFO - Starting data load to PYMYSQL table 'people_data'
+2025-08-22 15:20:12,219 - __main__ - INFO - SQLAlchemy engine created successfully using pymysql
+2025-08-22 15:20:12,425 - __main__ - INFO - Database connection test successful
+2025-08-22 15:20:14,433 - __main__ - INFO - Created backup table: people_data_backup_20250822_152012
+2025-08-22 15:20:17,122 - __main__ - INFO - Successfully loaded 50 rows into PYMYSQL table 'people_data'
+2025-08-22 15:20:17,236 - __main__ - INFO - Data validation passed: 50 rows in database
+2025-08-22 15:20:17,244 - __main__ - INFO - Report saved to etl_report_20250822_152017.json
+2025-08-22 15:20:17,245 - __main__ - INFO - ==================================================
+2025-08-22 15:20:17,246 - __main__ - INFO - ETL Pipeline Completed Successfully
+2025-08-22 15:20:17,247 - __main__ - INFO - Data source: api
+2025-08-22 15:20:17,247 - __main__ - INFO - Database: pymysql
+2025-08-22 15:20:17,248 - __main__ - INFO - Processed 50 rows in 7.22 seconds
+2025-08-22 15:20:17,249 - __main__ - INFO - ==================================================
+2025-08-22 15:20:17,249 - __main__ - INFO - ETL Pipeline executed successfully

@@ -1,0 +1,17 @@
+{
+  "execution_time": {
+    "start": "2025-08-22T13:34:05.751452",
+    "end": "2025-08-22T13:34:28.193594",
+    "duration_seconds": 22.442142
+  },
+  "data_statistics": {
+    "extracted_rows": 0,
+    "transformed_rows": 0,
+    "loaded_rows": 0
+  },
+  "success": false,
+  "errors": [
+    "API extraction failed: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56641950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "Failed to fetch data from API after 3 attempts: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /people_data (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EB56641950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+  ]
+}

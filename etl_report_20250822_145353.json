@@ -1,0 +1,17 @@
+{
+  "execution_time": {
+    "start": "2025-08-22T14:53:50.060357",
+    "end": "2025-08-22T14:53:53.325513",
+    "duration_seconds": 3.265156
+  },
+  "data_statistics": {
+    "extracted_rows": 50,
+    "transformed_rows": 50,
+    "loaded_rows": 0
+  },
+  "success": false,
+  "errors": [
+    "Load error: (mysql.connector.errors.NotSupportedError) Authentication plugin 'caching_sha2_password' is not supported\n(Background on this error at: https://sqlalche.me/e/20/tw8g)",
+    "Data loading failed"
+  ]
+}
